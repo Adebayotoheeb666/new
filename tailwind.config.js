@@ -1,5 +1,4 @@
 /** @type {import('tailwindcss').Config} */
-import tsConf from 'tailwind-configs'
 module.exports = {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
@@ -22,5 +21,5 @@ module.exports = {
       }
     },
   },
-  plugins: [tsConf],
+  plugins: [],
 };
